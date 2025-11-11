@@ -1,6 +1,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Fira+Code:wght@300..700&family=Geist+Mono:wght@100..900&family=Inconsolata:wght@200..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Momo+Trust+Sans:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-inconsolata: "Inconsolata", monospace;
   --font-fira-code: "Fira Code", monospace;
@@ -10,10 +12,10 @@
   --font-arimo: "Arimo", sans-serif;
   --font-lato: "Lato", sans-serif;
 
-  --color-1: #2f362f;
-  --color-2: #f8faf9;
-  --color-3: #d9d3c6;
-  --color-4: #788978;
+  --color--color-1: #2c2c38;
+  --color--color-2: #21212d;
+  --color--color-3: #20202c;
+  --color--color-4: #f4f5fa;
 }
 
 * {
